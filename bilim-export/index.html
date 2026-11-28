@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Билим Экспорт — демо-концепт сайта</title>
+<meta name="description" content="Демо-концепт сайта для Билим Экспорт. Не официальный сайт школы.">
+<style>
+:root{--a:#b91c1c;--b:#d97706;--ink:#0f172a;--muted:#475569;--bg:#f8fafc;--card:#fff;--line:#e2e8f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo{position:sticky;top:0;z-index:20;background:#111827;color:#f9fafb;font-size:14px;text-align:center;padding:8px 16px}
+.demo b{color:#fde68a}
+header.hero{background:linear-gradient(135deg,var(--a),color-mix(in srgb,var(--a) 70%,#000));color:#fff;padding:56px 0 64px}
+.kind{opacity:.85;font-size:15px;margin:0 0 8px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:0 0 12px}
+.tag{font-size:clamp(18px,2.6vw,24px);margin:0 0 12px;max-width:680px}
+.lead{opacity:.9;max-width:620px;margin:0 0 24px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-size:15px;margin-bottom:24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;border:0;border-radius:12px;padding:14px 22px;font:600 16px/1 system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--b);color:#111}.btn.sec{background:rgba(255,255,255,.15);color:#fff}
+.btn.dark{background:var(--a);color:#fff}
+section{padding:56px 0}h2{font-size:clamp(26px,4vw,34px);margin:0 0 8px}.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.lvl{display:inline-block;background:color-mix(in srgb,var(--a) 12%,#fff);color:var(--a);font-weight:700;border-radius:8px;padding:2px 10px;font-size:14px}
+.card h3{margin:10px 0 6px;font-size:20px}.card p{margin:0 0 10px;color:var(--muted)}.card small{color:var(--muted)}
+.quiz{max-width:640px}.q{margin:0 0 18px}.q p{font-weight:600;margin:0 0 8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}.opts label{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;cursor:pointer}
+.opts input{position:absolute;opacity:0}.opts input:checked+span{color:var(--a);font-weight:700}
+.opts label:has(input:checked){border-color:var(--a);background:color-mix(in srgb,var(--a) 8%,#fff)}
+.result{margin-top:16px;padding:16px;border-radius:12px;background:color-mix(in srgb,var(--b) 18%,#fff);display:none}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font:inherit}
+.chip[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}th{background:#f1f5f9;font-size:14px;color:var(--muted)}
+td button{padding:8px 14px;font-size:14px}
+.contacts{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{font-weight:600;cursor:pointer}
+footer{background:#0f172a;color:#cbd5e1;padding:32px 0;font-size:15px}footer a{color:#fde68a}
+dialog{border:0;border-radius:16px;max-width:420px;padding:24px}dialog::backdrop{background:rgba(15,23,42,.5)}
+input[type=text],input[type=tel]{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;margin:6px 0 12px}
+.note{font-size:14px;color:var(--muted)}
+.demo .short{display:none}
+@media (max-width:640px){th:nth-child(2),td:nth-child(2){display:none}.demo .full{display:none}.demo .short{display:inline}header.hero{padding:36px 0 44px}}
+</style>
+</head>
+<body>
+<div class="demo"><span class="full">Демо-концепт сайта для «Билим Экспорт» — подготовил Сейтек Бегалиев. <b>Это не официальный сайт школы.</b> Курсы, расписание и тексты — пример.</span><span class="short"><b>Демо-концепт</b> · не официальный сайт школы</span></div>
+
+<header class="hero"><div class="wrap">
+  <p class="kind">Языковая школа · обучение в Китае</p>
+  <h1>Билим Экспорт</h1>
+  <p class="tag">Китайский язык и поступление в университеты Китая</p>
+  <p class="lead">Курсы HSK с нуля до продвинутого уровня, офлайн и онлайн, сопровождение при поступлении.</p>
+  <div class="badge">★ 4,8 · 317 оценок в 2GIS</div>
+  <div class="btns"><a class="btn pri" href="#test">Узнать свой уровень</a><a class="btn sec" href="#schedule">Расписание групп</a></div>
+</div></header>
+
+<main>
+<section id="courses"><div class="wrap">
+  <h2>Программы</h2><p class="sub">Выберите направление — администратор подберёт группу и время.</p>
+  <div class="grid">
+    <article class="card"><span class="lvl">HSK 1–2</span><h3>Китайский с нуля</h3><p>Пиньинь, тоны, 300 первых слов, простые диалоги.</p><small>Курс 16 недель</small></article>
+    <article class="card"><span class="lvl">HSK 3–4</span><h3>Средний уровень</h3><p>Иероглифы, чтение, разговор на бытовые темы.</p><small>Курс 20 недель</small></article>
+    <article class="card"><span class="lvl">HSK 5–6</span><h3>Продвинутый</h3><p>Академический китайский, подготовка к экзамену.</p><small>Курс 24 недель</small></article>
+    <article class="card"><span class="lvl">Онлайн</span><h3>Онлайн-группы</h3><p>Те же программы из любого города.</p><small>Курс 16 недель</small></article>
+    <article class="card"><span class="lvl">Китай</span><h3>Поступление в Китай</h3><p>Подбор вуза, гранты, документы, сопровождение.</p><small>Индивидуально</small></article>
+  </div>
+</div></section>
+
+<section id="test" style="background:#fff"><div class="wrap">
+  <h2>Тест уровня за минуту</h2><p class="sub">Ответьте на 4 вопроса — покажем подходящую группу.</p>
+  <form class="quiz" id="quiz">
+    <div class="q"><p>1. Вы знаете пиньинь и четыре тона?</p><div class="opts"><label><input type="radio" name="q0" value="0" required><span>Нет</span></label><label><input type="radio" name="q0" value="0.5" required><span>Немного</span></label><label><input type="radio" name="q0" value="1" required><span>Да, уверенно</span></label></div></div>
+    <div class="q"><p>2. Сколько иероглифов вы узнаёте?</p><div class="opts"><label><input type="radio" name="q1" value="0" required><span>0–50</span></label><label><input type="radio" name="q1" value="0.5" required><span>50–600</span></label><label><input type="radio" name="q1" value="1" required><span>Больше 600</span></label></div></div>
+    <div class="q"><p>3. Можете рассказать о себе по-китайски?</p><div class="opts"><label><input type="radio" name="q2" value="0" required><span>Нет</span></label><label><input type="radio" name="q2" value="0.5" required><span>Пару фраз</span></label><label><input type="radio" name="q2" value="1" required><span>Свободно</span></label></div></div>
+    <div class="q"><p>4. Сдавали ли вы HSK?</p><div class="opts"><label><input type="radio" name="q3" value="0" required><span>Нет</span></label><label><input type="radio" name="q3" value="0.5" required><span>HSK 1–2</span></label><label><input type="radio" name="q3" value="1" required><span>HSK 3 и выше</span></label></div></div>
+    <button class="btn dark" type="submit">Показать результат</button>
+    <div class="result" id="quiz-result" role="status"></div>
+  </form>
+</div></section>
+
+<section id="schedule"><div class="wrap">
+  <h2>Расписание групп</h2><p class="sub">Фильтр по уровню — и сразу запись в нужную группу.</p>
+  <div class="filters" role="group" aria-label="Фильтр по уровню">
+    <button class="chip" type="button" data-level="all" aria-pressed="true">Все</button><button class="chip" type="button" data-level="HSK 1–2" aria-pressed="false">HSK 1–2</button><button class="chip" type="button" data-level="HSK 3–4" aria-pressed="false">HSK 3–4</button><button class="chip" type="button" data-level="HSK 5–6" aria-pressed="false">HSK 5–6</button><button class="chip" type="button" data-level="Онлайн" aria-pressed="false">Онлайн</button>
+  </div>
+  <table><thead><tr><th>Уровень</th><th>Дни</th><th>Время</th><th></th></tr></thead><tbody>
+    <tr data-level="HSK 1–2"><td><span class="lvl">HSK 1–2</span></td><td>Пн / Ср / Пт</td><td>09:00</td><td><button class="btn dark" type="button" data-enroll="HSK 1–2 · Пн / Ср / Пт · 09:00">Записаться</button></td></tr>
+    <tr data-level="HSK 1–2"><td><span class="lvl">HSK 1–2</span></td><td>Вт / Чт</td><td>17:00</td><td><button class="btn dark" type="button" data-enroll="HSK 1–2 · Вт / Чт · 17:00">Записаться</button></td></tr>
+    <tr data-level="HSK 3–4"><td><span class="lvl">HSK 3–4</span></td><td>Пн / Ср / Пт</td><td>14:00</td><td><button class="btn dark" type="button" data-enroll="HSK 3–4 · Пн / Ср / Пт · 14:00">Записаться</button></td></tr>
+    <tr data-level="HSK 3–4"><td><span class="lvl">HSK 3–4</span></td><td>Вт / Чт</td><td>18:00</td><td><button class="btn dark" type="button" data-enroll="HSK 3–4 · Вт / Чт · 18:00">Записаться</button></td></tr>
+    <tr data-level="HSK 5–6"><td><span class="lvl">HSK 5–6</span></td><td>Пн / Ср</td><td>16:00</td><td><button class="btn dark" type="button" data-enroll="HSK 5–6 · Пн / Ср · 16:00">Записаться</button></td></tr>
+    <tr data-level="Онлайн"><td><span class="lvl">Онлайн</span></td><td>Вт / Чт</td><td>19:00</td><td><button class="btn dark" type="button" data-enroll="Онлайн · Вт / Чт · 19:00">Записаться</button></td></tr>
+  </tbody></table>
+</div></section>
+
+<section id="faq" style="background:#fff"><div class="wrap">
+  <h2>Частые вопросы</h2><p class="sub">Ответы, которые сейчас администратор пишет в WhatsApp вручную.</p>
+  <details><summary>Сколько стоит обучение?</summary><p>Здесь будут ваши цены по уровням и форматам — их видно сразу, без переписки.</p></details>
+  <details><summary>Есть ли пробный урок?</summary><p>Да — запишитесь через форму, администратор подтвердит время.</p></details>
+  <details><summary>Можно заниматься онлайн?</summary><p>Укажем, какие группы доступны онлайн и как проходят занятия.</p></details>
+  <details><summary>Как оплатить?</summary><p>Картой, переводом, по QR-коду или наличными.</p></details>
+</div></section>
+
+<section id="contacts"><div class="wrap">
+  <h2>Контакты</h2><p class="sub">Пн–Пт 08:00–19:20, перерыв 12:30–13:30</p>
+  <div class="contacts"><div class="card"><span class="lvl">Адрес</span><h3>улица Жусупа Абдрахманова, 455, 3 этаж</h3><p>Бишкек</p></div>
+    <div class="card"><span class="lvl">Отзывы</span><h3>★ 4,8 в 2GIS</h3><p><a href="https://2gis.kg/bishkek/firm/70000001025305717" rel="noopener" target="_blank">Карточка школы в 2GIS</a></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  Это демо-концепт: так может выглядеть сайт «Билим Экспорт» — с тестом уровня, расписанием и записью в группу без переписки.<br>
+  Разработка: Сейтек Бегалиев · Telegram <a href="https://t.me/seitek2002" rel="noopener">@seitek2002</a>
+</div></footer>
+
+<dialog id="enroll">
+  <form method="dialog">
+    <h3 style="margin-top:0">Запись в группу</h3>
+    <p id="enroll-group" class="note"></p>
+    <label>Имя<input type="text" autocomplete="off"></label>
+    <label>Телефон<input type="tel" autocomplete="off"></label>
+    <p class="note">В демо заявка никуда не отправляется. На настоящем сайте она сразу придёт администратору в WhatsApp или Telegram — с выбранной группой и временем.</p>
+    <button class="btn dark" value="ok">Понятно</button>
+  </form>
+</dialog>
+
+<script>
+const levelMap=["HSK 1–2","HSK 3–4","HSK 5–6"];
+document.getElementById("quiz").addEventListener("submit",(e)=>{e.preventDefault();
+  const data=new FormData(e.target);let score=0,n=0;for(const v of data.values()){score+=Number(v);n++;}
+  const level=levelMap[Math.min(levelMap.length-1,Math.floor(score/n*levelMap.length))];
+  const box=document.getElementById("quiz-result");box.style.display="block";
+  box.textContent="Ваш ориентировочный уровень: "+level+". Посмотрите группы этого уровня в расписании ниже.";
+  document.querySelector('.chip[data-level="'+level+'"]')?.click();});
+const chips=document.querySelectorAll(".chip");
+chips.forEach((c)=>c.addEventListener("click",()=>{chips.forEach((x)=>x.setAttribute("aria-pressed",String(x===c)));
+  document.querySelectorAll("tbody tr").forEach((r)=>{r.hidden=c.dataset.level!=="all"&&r.dataset.level!==c.dataset.level;});}));
+const dlg=document.getElementById("enroll");
+document.querySelectorAll("[data-enroll]").forEach((b)=>b.addEventListener("click",()=>{document.getElementById("enroll-group").textContent="Группа: "+b.dataset.enroll;dlg.showModal();}));
+</script>
+</body>
+</html>
